@@ -1,0 +1,26 @@
+# Compiled binaries (Go)
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+/vdktool
+
+# Test binaries and coverage
+*.test
+*.out
+coverage.*
+
+# Go workspace file
+go.work
+go.work.sum
+
+# Sample disk images & extracted outputs
+*.vdk
+extracted/
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
